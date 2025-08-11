@@ -1,0 +1,15 @@
+{
+    "aws": [
+        {
+            "athenaBucketName": "s3://ATHENA_RESULTS_BUCKET_NAME",
+            "athenaRegion": "ATHENA_REGION",
+            "athenaDatabase": "ATHENA_DATABASE",
+            "athenaTable": "ATHENA_TABLE",
+            "athenaWorkgroup": "ATHENA_WORKGROUP",
+            "projectID": "314115176041",
+            "masterPayerARN": "PAYER_ACCOUNT_ROLE_ARN",
+            "serviceKeyName": "",
+            "serviceKeySecret": ""
+        }
+    ]
+}

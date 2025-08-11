@@ -1,0 +1,36 @@
+global:
+  prometheus:
+    # use if installed separately
+    enabled: false
+    fqdn: http://kube-prometheus-stack-prometheus.monitoring.svc:9090
+
+  grafana:
+    # use if installed separately
+    enabled: false
+    domainName: kube-prometheus-stack-grafana.monitoring.svc
+    proxy: false
+
+kubecostProductConfigs:
+  projectID: "314115176041"
+  cloudIntegrationSecret: cloud-integration
+  serviceKeySecretName: "cloud-service-key"  # to access spot instance data
+  grafanaURL: http://grafana-192.168.0.100.nip.io/dashboards
+
+prometheusRule:
+  # use if installed separately
+  enabled: true
+
+kubecostToken: "bGVwb3A2MzY4NUBwZXJjZWludC5jb20=xm343yadf98"
+
+ingress:
+  enabled: true
+  className: nginx
+  hosts: [kubecost-192.168.0.100.nip.io]
+
+networkCosts:
+  enabled: true
+  logLevel: info  # error, warn, info, debug, trace
+  prometheusScrape: true
+
+reporting:
+  productAnalytics: false
